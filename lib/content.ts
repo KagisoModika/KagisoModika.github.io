@@ -86,7 +86,7 @@ export const jobs: Job[] = [
   }
 ];
 
-export type Img = { src: string; alt: string; caption: string; w: number; h: number; layout?: 'full' | 'half' | 'phone' };
+export type Img = { src: string; alt: string; caption: string; w: number; h: number; layout?: 'full' | 'half' | 'phone'; badge?: string };
 export type Section = { heading: string; body?: string[]; bullets?: string[]; images?: Img[] };
 export type Project = {
   slug: string; no: string; kind: string; title: string; summary: string; did: string[]; stack: string[];
@@ -220,7 +220,7 @@ export const projects: Project[] = [
       'Leading the UX/UI and Razor Pages build of the partner side of Syspro\'s new unified portal. Full project page to follow.'
     ],
     stack: ['ASP.NET Razor Pages', '.NET', 'Figma', 'HubSpot', 'Canto', 'ZINFI'],
-    image: { src: '/images/work/syspro/website.webp', w: 800, h: 500, alt: 'Syspro website home page', caption: 'Syspro\'s public website, one of the sites I built and ran in Digital Marketing.', layout: 'full' },
+    image: { src: '/images/work/syspro/portal-peek.webp', w: 1200, h: 600, alt: 'Partner Pro onboarding page in dark mode, design preview', caption: 'Sneak peek: Partner Pro onboarding, design preview with sandbox data.', layout: 'full', badge: 'Sneak peek · design preview' },
     draft: true // held until Syspro signs off; write-up in private/syspro-case-study.draft.txt
   },
   {

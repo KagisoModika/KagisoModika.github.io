@@ -95,7 +95,10 @@ export default async function Home() {
               {p.image && isPublished(p) ? (
                 <Link className="project-media" href={`/work/${p.slug}`} aria-label={`View the ${p.title} project`}><img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /></Link>
               ) : (
-                <div className="project-media" aria-hidden={!p.image}>{p.image ? <img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /> : `[ ${p.title} screenshots coming ]`}</div>
+                <div className="project-media" aria-hidden={!p.image}>
+                  {p.image ? <img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /> : `[ ${p.title} screenshots coming ]`}
+                  {p.image?.badge && <span className="media-badge">{p.image.badge}</span>}
+                </div>
               )}
             </article>
           ))}
