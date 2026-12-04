@@ -75,7 +75,7 @@ export default async function Home() {
         <section id="work" className="section">
           <div className="work-head">
             <h2 className="display h-section">Selected<br /><span className="accent">Work</span></h2>
-            <p style={{ maxWidth: 360 }}>Each project has its own case study: the problem, what I decided, what I built and what changed.</p>
+            <p style={{ maxWidth: 360 }}>Each project has its own page: the problem, what I decided, what I built and what changed.</p>
           </div>
           {[...projects.filter((x) => !x.client), null, ...projects.filter((x) => x.client)].map((p) => p === null ? (
             <h3 key="clients" className="eyebrow accent" style={{ padding: '56px 0 8px', borderTop: '1px solid var(--line)' }}>Client projects</h3>
@@ -89,10 +89,14 @@ export default async function Home() {
                 {p.did.map((d) => <p key={d} className="bar-point">{d}</p>)}
                 <p className="stack-line">{p.stack.join(' · ')}</p>
                 {isPublished(p)
-                  ? <Link className="link-arrow" href={`/work/${p.slug}`}>Read the case study <span aria-hidden="true">→</span></Link>
-                  : <p className="stack-line">Case study coming soon</p>}
+                  ? <Link className="link-arrow" href={`/work/${p.slug}`}>View project <span aria-hidden="true">→</span></Link>
+                  : <p className="stack-line">Project page coming soon</p>}
               </div>
-              <div className="project-media" aria-hidden={!p.image}>{p.image ? <img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /> : `[ ${p.title} screenshots coming ]`}</div>
+              {p.image && isPublished(p) ? (
+                <Link className="project-media" href={`/work/${p.slug}`} aria-label={`View the ${p.title} project`}><img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /></Link>
+              ) : (
+                <div className="project-media" aria-hidden={!p.image}>{p.image ? <img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} loading="lazy" /> : `[ ${p.title} screenshots coming ]`}</div>
+              )}
             </article>
           ))}
           <div className="client-grid" style={{ marginTop: 8 }}>

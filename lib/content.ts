@@ -1,7 +1,7 @@
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export const asset = (p: string) => `${basePath}${p}`;
 
-// Single source of truth. The homepage, case studies, contact page,
+// Single source of truth. The homepage, project pages, contact page,
 // CV PDF, JSON-LD and llms.txt are all generated from this file.
 // Edit here, run `npm run build`, and everything stays in sync.
 
@@ -91,7 +91,7 @@ export type Section = { heading: string; body?: string[]; bullets?: string[]; im
 export type Project = {
   slug: string; no: string; kind: string; title: string; summary: string; did: string[]; stack: string[];
   role: string; period: string; url?: string; image?: Img; client?: boolean;
-  // draft: case study is written but not published (e.g. waiting for employer sign-off).
+  // draft: project page is written but not published (e.g. waiting for employer sign-off).
   // Its images live in private/held-images, outside the public folder and the repo.
   draft?: boolean;
   caseStudy?: { lede: string; note?: string; facts: { label: string; value: string }[]; hero?: Img; sections: Section[]; results: { n: string; l: string }[]; resultsNote?: string; next?: string[] };
@@ -217,9 +217,10 @@ export const projects: Project[] = [
     summary: 'Syspro is merging its customer and partner portals into one Syspro Portal. I rebranded the current Partner Pro portal and I lead the redesign of the partner experience, from wireframes to the Razor Pages build.',
     did: [
       'Rebranded the Partner Pro portal on ZINFI to the new Syspro brand, live January 2026 for about 120 partners.',
-      'Leading the UX/UI and Razor Pages build of the partner side of Syspro\'s new unified portal. Case study to follow.'
+      'Leading the UX/UI and Razor Pages build of the partner side of Syspro\'s new unified portal. Full project page to follow.'
     ],
     stack: ['ASP.NET Razor Pages', '.NET', 'Figma', 'HubSpot', 'Canto', 'ZINFI'],
+    image: { src: '/images/work/syspro/website.webp', w: 800, h: 500, alt: 'Syspro website home page', caption: 'Syspro\'s public website, one of the sites I built and ran in Digital Marketing.', layout: 'full' },
     draft: true // held until Syspro signs off; write-up in private/syspro-case-study.draft.txt
   },
   {
@@ -495,5 +496,5 @@ export const earlierClients: Client[] = [
   { slug: 'tir7', name: 'TiR7 Aluminium & Glares', industry: 'Aluminium & glass · Centurion & Limpopo', year: '2023', url: 'https://tir7.co.za', summary: 'Product-led site for an aluminium, glass and stainless steel fabricator.', did: [], stack: ['WordPress', 'Elementor'], images: [cl('tir7-home-hero', 1470, 771, 'TiR7 website', 'Product-led site for an aluminium and glass fabricator.')] }
 ];
 
-/** A project whose case study page is live. */
+/** A project whose page is live. */
 export const isPublished = (p: Project) => Boolean(p.caseStudy && !p.draft);

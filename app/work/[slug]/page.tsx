@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const p = projects.find((x) => x.slug === params.slug);
   if (!p) return {};
-  return { title: `${p.title} case study`, description: p.summary, alternates: { canonical: `/work/${p.slug}` }, openGraph: { title: `${p.title} case study — ${site.name}`, description: p.summary, url: `/work/${p.slug}` } };
+  return { title: `${p.title} project`, description: p.summary, alternates: { canonical: `/work/${p.slug}` }, openGraph: { title: `${p.title} — ${site.name}`, description: p.summary, url: `/work/${p.slug}` } };
 }
 
 export default function CaseStudy({ params }: { params: { slug: string } }) {

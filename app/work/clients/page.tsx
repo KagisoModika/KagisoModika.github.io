@@ -36,9 +36,9 @@ export default function Clients() {
             <p className="eyebrow">{p.kind} · {p.period}</p>
             <h2 className="display" style={{ fontSize: 54, lineHeight: 1, margin: '8px 0 14px' }}>{p.title}</h2>
             <p className="lead">{p.summary}</p>
-            <Link className="link-arrow" href={`/work/${p.slug}`}>Read the case study <span aria-hidden="true">→</span></Link>
+            <Link className="link-arrow" href={`/work/${p.slug}`}>View project <span aria-hidden="true">→</span></Link>
           </div>
-          {p.image && <div className="project-media"><img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} /></div>}
+          {p.image && <Link className="project-media" href={`/work/${p.slug}`} aria-label={`View the ${p.title} project`}><img src={asset(p.image.src)} alt={p.image.alt} width={p.image.w} height={p.image.h} /></Link>}
         </article>
       ))}
 

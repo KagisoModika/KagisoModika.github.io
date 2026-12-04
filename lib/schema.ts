@@ -26,7 +26,7 @@ export function projectSchema(p: Project) {
   return {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
-    name: `${p.title} — case study`,
+    name: p.title,
     url: `${site.url}/work/${p.slug}`,
     about: p.summary,
     creator: { '@id': `${site.url}/#person` },

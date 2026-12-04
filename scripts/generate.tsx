@@ -86,7 +86,7 @@ const CV = ({ priv }: { priv: boolean }) => (
           </View>
           <Text style={s.p}>{p.summary}</Text>
           {p.did.slice(0, 1).map((d) => <Bullet key={d}>{d}</Bullet>)}
-          <Text style={[s.meta, { marginTop: 2 }]}>{p.stack.join(' · ')}{isPublished(p) ? `  ·  Case study: ${site.url.replace('https://', '')}/work/${p.slug}` : ''}</Text>
+          <Text style={[s.meta, { marginTop: 2 }]}>{p.stack.join(' · ')}{isPublished(p) ? `  ·  Project: ${site.url.replace('https://', '')}/work/${p.slug}` : ''}</Text>
         </View>
       ))}
 
