@@ -1,0 +1,56 @@
+# Kagiso Modika
+
+> Kagiso Modika is a Johannesburg web developer and founder of Briggi Tech. He builds WordPress, React and Next.js sites and systems, runs their servers, and makes them visible on Google and in AI answers.
+
+Kagiso Modika (also known as Kay Gee) is based in Midrand, Johannesburg, South Africa. Contact: https://kagisomodika.github.io/contact
+
+## Experience
+- Specialist: Web Developer, Syspro (Sept 2025 — Present, Channel Marketing · Johannesburg): Lead the UX/UI redesign of the Partner Pro experience as Syspro merges its customer and partner portals into one Syspro Portal: grayscale wireframes, brand colour pass, then the ASP.NET Razor Pages build. Rebranded the Partner Pro portal on ZINFI to the new Syspro brand (live January 2026, about 120 partners): every page and graphic designed and built by me. Guide the move of partner assets from ZINFI to Canto, and hand finished pages to the Portal team to publish.
+- Web Designer, Syspro (May 2023 — Aug 2025, Digital Marketing · Johannesburg): Designed, built and maintained 13 regional Syspro websites, mostly WordPress (US, Canada, UK, EU, Kenya, South Africa, Australia, Asia, Singapore, Philippines, Malaysia, Thailand, Indonesia), since merged into www.syspro.com. UX/UI and front end of the old Customer Portal (HTML, CSS). Monthly HubSpot mailers, partner and general campaigns in HubSpot and ZINFI, bi-weekly blogs, and banners, web images and infographics.
+- Founder & Managing Director, Briggi Tech (2016 — Present, Midrand): Run five divisions: e-commerce, web & design, print & branding, government tenders and logistics. Relaunched briggitech.co.za in November 2026: 186 categories cut to 11 sections, ~820 products rewritten, mobile PageSpeed 73 → 93. Got the store back into Google Merchant Center after a suspension: 803 of 833 products approved.
+- FOO — Census 2022, Stats SA (Nov 2021 — May 2022, Polokwane & Cape Town): Led 10 direct reports, each running a team of 5–8 fieldworkers. Planned coverage, tracked progress daily and solved problems in the field across two cities. Kept data quality and deadlines on track in a national, time-boxed operation.
+- Graphic Designer, Jetline (Oct 2018 — Dec 2020, Polokwane): Designed digital and print assets for corporate clients. Led brand refreshes and identity updates under tight deadlines.
+
+## Projects
+- [Briggi Tech](https://kagisomodika.github.io/work/briggi-tech): My own tech store and test lab. In November 2026 I relaunched it: a new shop structure, ~820 rewritten products, FAQ schema for AI answers, and a site that went from PageSpeed 73 to 93 on mobile. Stack: WooCommerce, WordPress, Yoast, JSON-LD, Cloudflare, Search Console, Merchant Center.
+- [Syspro Partner Pro](https://kagisomodika.github.io/#work): Syspro is merging its customer and partner portals into one Syspro Portal. I rebranded the current Partner Pro portal and I lead the redesign of the partner experience, from wireframes to the Razor Pages build. Stack: ASP.NET Razor Pages, .NET, Figma, HubSpot, Canto, ZINFI.
+- [Sorora](https://kagisomodika.github.io/work/sorora): A business management system for South African SMEs: quotes, invoices, payments, cashflow, stock across branches, a point of sale and SARS-ready payroll, in one login. Live with paying clients. Stack: Next.js, React, Tailwind CSS, Node.js / Express, MariaDB, Nginx, PM2, PayFast, Resend.
+- [Gaz Man](https://kagisomodika.github.io/work/gaz-man): A 24-hour LPG depot in Polokwane with a Mokopane branch. I built their first site in 2021, then rebuilt it from the copy up in 2026: one clear 24-hour message, a page per branch and a safety FAQ. Stack: HTML, CSS, Schema.org JSON-LD, cPanel, Google Business Profile.
+
+## Client projects
+- Academicz Club (Online tutoring, Grade 7–12 · National, 2026) https://academiczclub.co.za: A new business that needed a brand and a website from scratch. During content approval it pivoted from in-person tutoring in Polokwane to fully online across South Africa, and the site moved with it.
+- The Dental Hub (Dr MV Sibuyi) (Dental practice · Polokwane & Giyani, 2026) https://drsibuyi.co.za: A two-branch practice site with online booking. In November 2026, with the client weighing a competing designer's proposal, I audited the site and designed a new concept that won.
+- Gold Modika Leadership Institute & Consulting (Leadership coaching & consulting, 2026) https://goldmodika.com: The business had a PowerPoint company profile and no website. I turned the deck into a five-page site.
+- B Excel Radiology (Diagnostic imaging · Tzaneen, 2026) https://bexcelradiology.co.za: A brand system, website and print for a multi-service radiology practice with outreach clinics.
+- Dr Ntshengedzeni Mulaudzi (Gynaecologist & obstetrician · 5 Limpopo practices, 2018) https://ntshengemulaudzi.co.za: Practice site for a specialist with five locations. Designed, hosted and still maintained.
+- Eko Kobra (Security & training · Eastern Cape, 2018) https://ekokobra.co.za: Early work: training, guarding, armed response and a shooting range, in one place.
+- Dr MA Poto (Psychiatrist · Polokwane, 2020) https://drpoto.co.za: Practice site with the conditions treated explained for patients.
+- Linkage SA Group (ICT & 4IR advisory · Limpopo, 2021) https://linkagegroup.co.za: Corporate site for an ICT empowerment group, with its events and community work.
+- Bahlaloga Holdings (Cleaning services · Gauteng, 2021) https://bahlalogaholdings.co.za: Site for a residential and commercial cleaning company.
+- Dinaledi Composite Engineering (Composite engineering · Pretoria, 2022) https://dinaledi-composite.com: First online presence for a carbon-fibre and composite parts maker for mine ventilation fans.
+- TiR7 Aluminium & Glares (Aluminium & glass · Centurion & Limpopo, 2023) https://tir7.co.za: Product-led site for an aluminium, glass and stainless steel fabricator.
+- All client work: https://kagisomodika.github.io/work/clients
+
+## Skills
+- Frontend: HTML5, CSS3, JavaScript, React, Next.js (App Router), Tailwind CSS, Responsive & accessible builds
+- Backend & data: ASP.NET Razor Pages, Node.js / Express, PHP, MariaDB / MySQL, REST APIs, PayFast, PDF generation
+- WordPress: Custom plugins, Custom themes, WooCommerce, Elementor, Yoast, Plugin & update management
+- Servers & hosting: Linux VPS, Nginx, PM2, Key-only SSH, Cloudflare, WHM / cPanel, DNS, Vercel, GitHub Actions
+- Search & growth: SEO, AEO / GEO, JSON-LD schema, Search Console, Merchant Center, GA4, HubSpot, ZINFI, Canto
+- Design: Figma, Photoshop, Illustrator, InDesign, CorelDRAW, Premiere Pro
+
+## Leadership
+- Led 10 team leads and their fieldworkers across two cities: As an FOO in Polokwane and Cape Town, I had 10 direct reports, each leading 5–8 fieldworkers, against a fixed national deadline.
+- Leading the Partner Pro redesign: Syspro is merging its customer and partner portals into one. I set the method (wireframes, colour pass, build), took each phase to the team for approval, guide the asset move to Canto, and hand finished pages to the Portal team.
+- Took the portal from SYSPRO to Syspro: Rebranded every page and graphic of the live Partner Pro portal to the new Syspro brand, launched January 2026 for about 120 partners.
+- 13 regional websites, one brand: As Web Designer in Digital Marketing I built and ran 13 regional Syspro websites, worked on the old Customer Portal front end, and shipped monthly mailers, campaigns, bi-weekly blogs and graphics.
+- Back into Google Shopping: After a Merchant Center suspension, I fixed the policies and business details, resubmitted, and got 803 of 833 products approved, while relaunching the whole store in under three weeks.
+- Never block a sale: For till logins I chose PIN-based cashier sessions on top of a shared login, and made customer details optional with a warning: speed for the cashier, records when the customer agrees.
+- Safety over convenience: When self-serve CSV import caused duplicates for a client, I removed it and made import a guided service. Client data is never changed on assumption.
+- One action above everything: Gas runs out at night. So the redesign puts the phone number and an open-now badge first, and everything else second.
+
+## Links
+- [CV (PDF)](https://kagisomodika.github.io/kagiso-modika-cv.pdf)
+- [Contact](https://kagisomodika.github.io/contact)
+- [LinkedIn](https://www.linkedin.com/in/kagisomodika/)
+- [GitHub](https://github.com/KagisoModika)
