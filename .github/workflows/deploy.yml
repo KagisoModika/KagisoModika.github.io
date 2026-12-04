@@ -32,7 +32,7 @@ jobs:
           NEXT_PUBLIC_BASE_PATH: ${{ vars.BASE_PATH }}
           NEXT_PUBLIC_GA_ID: ${{ vars.GA_ID }}
           NEXT_PUBLIC_WEB3FORMS_KEY: ${{ vars.WEB3FORMS_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}  # token with read:user so private contributions count; if unset, the site uses the figures in lib/content.ts
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
