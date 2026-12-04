@@ -57,7 +57,7 @@ export const jobs: Job[] = [
     ]
   },
   {
-    company: 'Syspro', tab: 'Syspro · Digital Marketing', role: 'Web Designer', dates: 'May 2023 — Aug 2025', place: 'Digital Marketing · Johannesburg',
+    company: 'Syspro', tab: 'Syspro, Digital Marketing', role: 'Web Designer', dates: 'May 2023 — Aug 2025', place: 'Digital Marketing · Johannesburg',
     points: [
       'Designed, built and maintained 13 regional Syspro websites, mostly WordPress (US, Canada, UK, EU, Kenya, South Africa, Australia, Asia, Singapore, Philippines, Malaysia, Thailand, Indonesia), since merged into www.syspro.com.',
       'UX/UI and front end of the old Customer Portal (HTML, CSS).',

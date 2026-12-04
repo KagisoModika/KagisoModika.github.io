@@ -78,7 +78,8 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 /* Experience */
 .exp { display: flex; flex-wrap: wrap; gap: 40px; }
 .tabs { display: flex; flex-direction: column; flex: 0 1 260px; border-left: 2px solid var(--line); }
-.tab { text-align: left; background: transparent; color: var(--text); border: none; border-left: 2px solid transparent; margin-left: -2px; padding: 14px 20px; font: 600 13px/1.4 var(--body); letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; min-height: 44px; }
+.tab { text-align: left; background: transparent; color: var(--text); border: none; border-left: 2px solid transparent; margin-left: -2px; padding: 14px 20px; font: 500 16px/1.4 var(--body); cursor: pointer; min-height: 44px; border-radius: 0 8px 8px 0; transition: color .2s, background .2s; }
+.tab:focus-visible { outline: none; background: rgba(94,242,196,0.08); color: var(--accent); }
 .tab[aria-selected='true'] { color: var(--accent); border-left-color: var(--accent); background: rgba(255,255,255,0.04); }
 .tab:hover { color: var(--text-strong); }
 .exp-panel { flex: 999 1 420px; min-width: 0; }
